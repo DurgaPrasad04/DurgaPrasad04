@@ -29,8 +29,8 @@ Strong with HTML, CSS, and JavaScript. Working knowledge of React and Node.js.
 
 ## 🚀 Featured Projects
 **Security & Networking**
-- **[Wireshark Packet Analysis](link)** – Traffic captures and findings. *(add when ready)*
-- **[Splunk Log Analysis](link)** – Searches and dashboards for detection. *(add when ready)*
+- **[Wireshark Packet Analysis](link)** – Traffic captures and findings.
+- **[Splunk Log Analysis](link)** – Searches and dashboards for detection.
 
 **Web & Embedded**
 - **[Meet My Clone](link)** – Real-time multi-user chat app (Node.js, Socket.IO)
