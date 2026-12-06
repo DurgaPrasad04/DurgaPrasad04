@@ -48,3 +48,8 @@ Practicing SOC skills with Splunk, Wireshark, and hands-on labs (TryHackMe / Blu
 
 ## 📫 Connect
 [LinkedIn](https://linkedin.com/in/durga-prasad-tandarasi-04a05328) · 810durgaprasad@gmail.com
+
+## 🚀 Featured Projects
+- **[Social Media Dashboard](https://github.com/DurgaPrasad04/CodeAlpha_Social-Media-Dashboard)** – JavaScript dashboard
+- **[Image Gallery](https://github.com/DurgaPrasad04/CodeAlpha_Image-Gallery)** – Responsive gallery
+- **[Fitness Tracking App](https://github.com/DurgaPrasad04/CodeAlpha_Fitness-Tracking-App)** – Workout and progress tracker
