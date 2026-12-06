@@ -1,6 +1,6 @@
 # Hi, I'm Durga Prasad 👋
 
-**Aspiring SOC Analyst | Cybersecurity Analyst** based in Visakhapatnam, India.
+**B.Tech Information Technology (2026) | Aspiring SOC Analyst | Cybersecurity | Splunk, Wireshark, Burp Suite | Software Developer | Front-End Developer | React.js | JavaScript | Python | AWS Cloud | Open to Work** based in Visakhapatnam, India.
 B.Tech IT graduate with a foundation in networking and security monitoring, who also builds web applications.
 
 ## 🔐 Security & Networking (Primary Focus)
