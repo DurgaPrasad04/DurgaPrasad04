@@ -1,9 +1,11 @@
 # Hi, I'm Durga Prasad 👋
 
-**B.Tech Information Technology (2026) | Aspiring SOC Analyst | Cybersecurity | Splunk, Wireshark, Burp Suite | Software Developer | Front-End Developer | React.js | JavaScript | Python | AWS Cloud | Open to Work** based in Visakhapatnam, India.
-B.Tech IT graduate with a foundation in networking and security monitoring, who also builds web applications.
+**Aspiring SOC Analyst | Cybersecurity Analyst | Front-End Developer**
+📍 Visakhapatnam, India · 🟢 Open to work
 
-## 🔐 Security & Networking (Primary Focus)
+B.Tech Information Technology graduate (2026) with a foundation in networking and security monitoring, who also builds web applications.
+
+## 🔐 Security & Networking
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=portswigger&logoColor=white)
@@ -28,28 +30,18 @@ Strong with HTML, CSS, and JavaScript. Working knowledge of React and Node.js.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ## 🚀 Featured Projects
-**Security & Networking**
-- **[Wireshark Packet Analysis](link)** – Traffic captures and findings.
-- **[Splunk Log Analysis](link)** – Searches and dashboards for detection.
-
-**Web & Embedded**
-- **[Meet My Clone](link)** – Real-time multi-user chat app (Node.js, Socket.IO)
-- **[Smart Toll Gate System](link)** – RFID, Arduino, and GSM-based automated toll system
 - **[Social Media Dashboard](https://github.com/DurgaPrasad04/CodeAlpha_Social-Media-Dashboard)** – JavaScript dashboard
 - **[Image Gallery](https://github.com/DurgaPrasad04/CodeAlpha_Image-Gallery)** – Responsive gallery
+- **[Fitness Tracking App](https://github.com/DurgaPrasad04/CodeAlpha_Fitness-Tracking-App)** – Workout and progress tracker
 
 ## 🎓 Education & Certifications
 - B.Tech Information Technology, ANITS (2022–2026)
+- NASSCOM FutureSkills Prime – Certificate in Cyber Security (NSQF Level 5), Gold category
 - AWS Cloud Computing with DevOps, APSSDC
-- Level 2 Web Developer Certification, IBM
+- IBM Level 2 Web Developer Certification
 
 ## 🌱 Currently
 Practicing SOC skills with Splunk, Wireshark, and hands-on labs (TryHackMe / Blue Team labs), and improving React.
 
 ## 📫 Connect
-[LinkedIn](https://linkedin.com/in/durga-prasad-tandarasi-04a05328) · 810durgaprasad@gmail.com
-
-## 🚀 Featured Projects
-- **[Social Media Dashboard](https://github.com/DurgaPrasad04/CodeAlpha_Social-Media-Dashboard)** – JavaScript dashboard
-- **[Image Gallery](https://github.com/DurgaPrasad04/CodeAlpha_Image-Gallery)** – Responsive gallery
-- **[Fitness Tracking App](https://github.com/DurgaPrasad04/CodeAlpha_Fitness-Tracking-App)** – Workout and progress tracker
+[LinkedIn](https://www.linkedin.com/in/durga-prasad-tandarasi-04a05328b) · 810durgaprasad@gmail.com
